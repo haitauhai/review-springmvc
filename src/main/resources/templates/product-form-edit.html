@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Edit Product</title></head>
+<body>
+<h2>Edit Product</h2>
+<a th:href="@{/product}">Return home</a>
+<p style="color: green" th:text="${session.message}"></p>
+<p style="color: red" th:text="${session.error}"></p>
+<form th:action="@{/product/save-update}" th:object="${product}" method="post">
+    <label>Id: <input type = "number" th:field="*{id}" readonly ></label></br>
+    <label>Name: <input type="text" th:field="*{name}" /></label><br/>
+    <label>Description: <input type="text" th:field="*{description}" /></label><br/>
+    <label>Price: <input type="number" th:field="*{price}" /></label><br/>
+    <label>Type: <input type="text" th:field="*{type}" /></label><br/>
+    <button type="submit">Save</button>
+</form>
+</body>
+</html>

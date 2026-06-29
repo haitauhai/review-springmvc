@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>View Detail Product</title></head>
+<body>
+<h2>View Detail Product</h2>
+<a th:href="@{/product}">Return home</a>
+    <label>Id: <p  th:text="${product.getId()}"></label></br>
+    <label>Name: <p  th:text="${product.getName()}"/></label><br/>
+    <label>Description: <p th:text="${product.getDescription()}" /></label><br/>
+    <label>Price: <p th:text="${product.getPrice()}" /></label><br/>
+    <label>Type: <p th:text="${product.getType()}" /></label><br/>
+</body>
+</html>
